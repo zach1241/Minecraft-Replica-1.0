@@ -4,7 +4,11 @@ This is a 3D game i created, has simple minecraft game mechanics. I coded this i
 Game Control(Key):
 
 w = forward direction
+
 a = left direction
+
 s = back direction
+
 d = right direction
+
 shift + direction = Sprint
